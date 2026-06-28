@@ -1,0 +1,8 @@
+# remove this if this repo is the local project
+# langchain
+
+langchain-community
+langchain-openai
+langchain-groq
+python-dotenv
+langchain-google-genai
